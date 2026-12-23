@@ -77,6 +77,9 @@ vvp alu_sim
 ```bash
 gtkwave alu2b.vcd
 ```
+### Simulation Waveform
+
+![ALU Simulation Waveform](alu2b_waveform.png)
 
 ## Tools & Technologies
 
