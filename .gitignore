@@ -1,0 +1,10 @@
+# Simulation waveform files
+*.vcd
+
+# Simulation executable
+sim
+a.out
+
+# Temporary files
+*.tmp
+.DS_Store
