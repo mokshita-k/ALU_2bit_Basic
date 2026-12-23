@@ -1,9 +1,5 @@
 # 2-Bit Arithmetic Logic Unit (ALU) | Verilog HDL
 
-\<p align="center">   \<strong>A Combinational RTL Design Project\</strong>   \<br>   Designed and simulated using Verilog HDL \</p>
-
----
-
 ## Overview
 
 A 2-bit combinational ALU designed using Verilog HDL, supporting eight arithmetic, logical, and bit-shifting operations. The design also generates five status flags to represent important arithmetic and result conditions.
